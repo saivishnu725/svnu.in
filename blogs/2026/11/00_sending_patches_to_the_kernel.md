@@ -86,8 +86,6 @@ this one went to the linux-media list. same email workflow as before, different 
 
 the patch is [here](https://lore.kernel.org/linux-media/20260623162403.21641-1-saivishnu725@gmail.com/).
 
-<!-- TODO: update with status once it gets picked up / reviewed -->
-
 ## disclaimer
 
 neither of these is real kernel development. one is a doc comment and the other is a help string in a userspace tool. i know. but the hard part for me was never the code, it was figuring out how to get it in front of the right people in the right format. that part i now (kind of) know.
@@ -96,3 +94,9 @@ see you in the next one: [[01_small_fixes_on_github|01 - small fixes on github]]
 
 laters!
 svnu©️ 06-November-2026 10:56
+
+## update:
+
+the [v4l-utils patch](https://lore.kernel.org/linux-media/20260623162403.21641-1-saivishnu725@gmail.com/) got accepted. both patches are in now. second subsystem, second maintainer, still no idea how my commit titles keep surviving.
+
+svnu©️ 12-December-2026 16:10
